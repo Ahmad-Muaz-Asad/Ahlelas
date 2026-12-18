@@ -1,0 +1,70 @@
+# Virtual environments
+chest_xray_env/
+env/
+venv/
+.venv/
+ENV/
+
+# Raw dataset (NIH ChestX-ray14 - too large for Git)
+data/raw/*
+!data/raw/.gitkeep
+
+# Model weights / checkpoints (store externally via DagsHub, Drive, Releases, or Git LFS)
+*.pth
+*.pt
+*.keras
+*.h5
+*.hdf5
+*.onnx
+*.safetensors
+*.ckpt
+*.pkl
+*.joblib
+models/keras/*
+!models/keras/.gitkeep
+models/pytorch/*
+!models/pytorch/.gitkeep
+
+# Archives & compressed backups
+*.rar
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Experiment tracking / logs
+mlruns/
+mlartifacts/
+*.log
+wandb/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+*.swo
+Thumbs.db
+Desktop.ini
+.DS_Store
+
